@@ -12,7 +12,7 @@ Aspiring Software Developer| Python | SQL | AI/ML | Backend Development
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/assets/Developer.gif">
 - 🎓 Computer Science & Engineering Graduate
-    - 💼 Currently seeking a **fresher opportunity in Software Development*
+- 💼 Currently seeking a **fresher opportunity in Software Development*
 
 ### 👨‍💻 About Me
 
