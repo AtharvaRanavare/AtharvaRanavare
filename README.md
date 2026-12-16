@@ -11,9 +11,8 @@ Aspiring Software Developer| Python | SQL | AI/ML | Backend Development
 </h3>
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/assets/Developer.gif">
-
-   -🎓 Computer Science & Engineering Graduate From MIT World Peace University
-     -💼 Currently seeking a **fresher opportunity in Software Development**
+**Computer Science & Engineering Graduate From MIT World Peace University
+Currently seeking a **fresher opportunity in Software Development**
 
 ### 👨‍💻 About Me
 
